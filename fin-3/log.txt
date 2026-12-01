@@ -1,0 +1,166 @@
+============================================================
+执行时间: 2026-12-01 11:31:05
+用户输入选项: A (查看CPU硬件信息)
+显示信息:
+[CPU 硬件信息]
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) i5-8200Y CPU @ 1.30GHz
+CPU family:                              6
+Model:                                   142
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+Stepping:                                9
+Microcode version:                       0xf6
+CPU(s) scaling MHz:                      19%
+CPU max MHz:                             3900.0000
+CPU min MHz:                             400.0000
+BogoMIPS:                                3199.92
+Virtualization:                          VT-x
+L1d cache:                               64 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)
+L2 cache:                                512 KiB (2 instances)
+L3 cache:                                4 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+============================================================
+
+============================================================
+执行时间: 2026-12-01 11:31:05
+用户输入选项: B (查看进程运行信息)
+显示信息:
+[进程运行信息]
+当前系统进程总数: 14
+按 CPU 占用排序的前 15 个进程:
+    PID    PPID USER     %CPU %MEM STAT COMMAND
+    211     210 lin       100  0.0 R+   ps
+      1       0 lin      34.6  0.9 Sl   exe
+    167       1 lin       8.2  0.0 Z+   chromium <defunct>
+    166       1 lin       8.1  0.0 Z+   chromium <defunct>
+     56       1 lin       6.0  0.0 Z+   chromium <defunct>
+     55       1 lin       5.5  0.0 Z+   chromium <defunct>
+    171       1 lin       5.5  0.0 Z+   chromium <defunct>
+     19      17 lin       3.4  0.1 S+   python3
+     17       1 lin       0.0  0.0 Ss+  bash
+     50       1 lin       0.0  0.0 Z    chrome_crashpad <defunct>
+     52       1 lin       0.0  0.0 Z    chrome_crashpad <defunct>
+    203      19 lin       0.0  0.0 S+   sysmenu
+    210     203 lin       0.0  0.0 S+   sh
+    212     210 lin       0.0  0.0 S+   head
+============================================================
+
+============================================================
+执行时间: 2026-12-01 11:31:05
+用户输入选项: C (查看内存硬件信息、内存使用信息)
+显示信息:
+[内存硬件信息 (lsmem)]
+Memory block size:                128M
+Total online memory:               16G
+Total offline memory:               0B
+Memmap on memory parameter:         no
+
+[内存使用信息 (free -h)]
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       3.4Gi       6.7Gi       300Mi       5.9Gi        12Gi
+Swap:           27Gi          0B        27Gi
+
+[核心内存指标 (/proc/meminfo)]
+MemTotal:       16259632 kB
+MemFree:         7044724 kB
+MemAvailable:   12655724 kB
+Buffers:            2752 kB
+Cached:          6113284 kB
+SwapTotal:      29360120 kB
+SwapFree:       29360120 kB
+============================================================
+
+============================================================
+执行时间: 2026-12-01 11:31:05
+用户输入选项: F (退出)
+显示信息:
+已退出系统信息交互菜单，再见！
+============================================================
+
+============================================================
+执行时间: 2026-12-01 11:31:08
+用户输入选项: D (查看存储设备硬件信息、存储设备使用信息)
+显示信息:
+[存储设备硬件信息 (lsblk)]
+NAME           SIZE TYPE TRAN ROTA MODEL
+mmcblk0      116.5G disk mmc     0 
+├─mmcblk0p1      1G part mmc     0 
+├─mmcblk0p2     20G part mmc     0 
+└─mmcblk0p3   95.5G part mmc     0 
+mmcblk0boot0     4M disk mmc     0 
+mmcblk0boot1     4M disk mmc     0 
+zram0            8G disk         0 
+
+[块设备硬件标识 (/sys/block)]
+  mmcblk0      型号/标识: hDEaP3
+
+[存储设备使用信息 (df -hT)]
+Filesystem     Type   Size  Used Avail Use% Mounted on
+/dev/mmcblk0p3 btrfs   96G   30G   66G  31% /etc
+============================================================
+
+============================================================
+执行时间: 2026-12-01 11:31:09
+用户输入选项: E (查看系统版本信息)
+显示信息:
+[内核与主机信息 (uname -a)]
+Linux sandbox 7.3.6-arch1-1 #1 SMP PREEMPT_DYNAMIC Tue, 24 Nov 2026 04:08:01 +0000 x86_64 GNU/Linux
+
+[操作系统发行版 (/etc/os-release)]
+NAME="Arch Linux"
+PRETTY_NAME="Arch Linux"
+ID=arch
+BUILD_ID=rolling
+
+[内核编译版本 (/proc/version)]
+Linux version 7.3.6-arch1-1 (linux@archlinux) (gcc (GCC) 16.2.1 20260810, GNU ld (GNU Binutils) 2.47) #1 SMP PREEMPT_DYNAMIC Tue, 24 Nov 2026 04:08:01 +0000
+============================================================
+
+============================================================
+执行时间: 2026-12-01 11:31:09
+用户输入选项: Z (无效选项)
+显示信息:
+无效的输入选项 "Z"，请输入 A-F 之间的选项。
+============================================================
+
+============================================================
+执行时间: 2026-12-01 11:31:09
+用户输入选项: F (退出)
+显示信息:
+已退出系统信息交互菜单，再见！
+============================================================
+
+============================================================
+执行时间: 2026-12-01 11:31:13
+用户输入选项: E (查看系统版本信息)
+显示信息:
+[内核与主机信息 (uname -a)]
+Linux sandbox 7.3.6-arch1-1 #1 SMP PREEMPT_DYNAMIC Tue, 24 Nov 2026 04:08:01 +0000 x86_64 GNU/Linux
+
+[操作系统发行版 (/etc/os-release)]
+NAME="Arch Linux"
+PRETTY_NAME="Arch Linux"
+ID=arch
+BUILD_ID=rolling
+
+[内核编译版本 (/proc/version)]
+Linux version 7.3.6-arch1-1 (linux@archlinux) (gcc (GCC) 16.2.1 20260810, GNU ld (GNU Binutils) 2.47) #1 SMP PREEMPT_DYNAMIC Tue, 24 Nov 2026 04:08:01 +0000
+============================================================
+
+============================================================
+执行时间: 2026-12-01 11:31:14
+用户输入选项: F (退出)
+显示信息:
+已退出系统信息交互菜单，再见！
+============================================================
+
