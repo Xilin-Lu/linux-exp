@@ -1,0 +1,2 @@
+Parent process (PID=379, PPID=378) wrote this line.
+Child  process (PID=380, PPID=1) wrote this line.
